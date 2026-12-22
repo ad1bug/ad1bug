@@ -5,7 +5,7 @@
 
 <!--[visitors](https://komarev.com/ghpvc/?username=bhagat2k)-->
 
-![Aditya's GitHub stats](https://github-readme-stats.vercel.app/api?username=bhagat2k&theme=dark&show_icons=true&rank_icon=github)
+![Aditya's GitHub stats](https://github-readme-stats.vercel.app/api?username=AD1BUG&theme=dark&show_icons=true&rank_icon=github)
 
 <!--[Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=bhagat2k&layout=compact&theme=dark&show_icons=true)
 
